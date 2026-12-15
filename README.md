@@ -921,4 +921,12 @@
 |  |
 | ------- |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0787-cheapest-flights-within-k-stops) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0416-partition-equal-subset-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0416-partition-equal-subset-sum) |
 <!---LeetCode Topics End-->
