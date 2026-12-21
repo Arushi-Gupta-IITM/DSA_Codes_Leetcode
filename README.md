@@ -82,6 +82,7 @@
 | [0455-assign-cookies](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0455-assign-cookies) |
 | [0463-island-perimeter](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0463-island-perimeter) |
 | [0485-max-consecutive-ones](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0485-max-consecutive-ones) |
+| [0494-target-sum](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0494-target-sum) |
 | [0496-next-greater-element-i](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0496-next-greater-element-i) |
 | [0498-diagonal-traverse](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0498-diagonal-traverse) |
 | [0503-next-greater-element-ii](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0503-next-greater-element-ii) |
@@ -391,6 +392,7 @@
 | [0392-is-subsequence](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0392-is-subsequence) |
 | [0410-split-array-largest-sum](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0410-split-array-largest-sum) |
 | [0416-partition-equal-subset-sum](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0416-partition-equal-subset-sum) |
+| [0494-target-sum](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0509-fibonacci-number) |
 | [0746-min-cost-climbing-stairs](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0746-min-cost-climbing-stairs) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0787-cheapest-flights-within-k-stops) |
@@ -694,6 +696,7 @@
 | [0090-subsets-ii](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0090-subsets-ii) |
 | [0131-palindrome-partitioning](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0131-palindrome-partitioning) |
 | [0257-binary-tree-paths](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0257-binary-tree-paths) |
+| [0494-target-sum](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0494-target-sum) |
 ## Doubly-Linked List
 |  |
 | ------- |
@@ -925,8 +928,10 @@
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0416-partition-equal-subset-sum) |
+| [0494-target-sum](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0494-target-sum) |
 ## 0-1 Knapsack
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0416-partition-equal-subset-sum) |
+| [0494-target-sum](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0494-target-sum) |
 <!---LeetCode Topics End-->
