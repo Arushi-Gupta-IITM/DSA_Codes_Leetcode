@@ -362,6 +362,7 @@
 | [0557-reverse-words-in-a-string-iii](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0567-permutation-in-string](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0567-permutation-in-string) |
 | [0709-to-lower-case](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0709-to-lower-case) |
+| [1143-longest-common-subsequence](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/1143-longest-common-subsequence) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1768-merge-strings-alternately](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/1768-merge-strings-alternately) |
@@ -400,6 +401,7 @@
 | [0787-cheapest-flights-within-k-stops](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0931-minimum-falling-path-sum](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0931-minimum-falling-path-sum) |
 | [1137-n-th-tribonacci-number](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/1137-n-th-tribonacci-number) |
+| [1143-longest-common-subsequence](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/1143-longest-common-subsequence) |
 | [1289-minimum-falling-path-sum-ii](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/1289-minimum-falling-path-sum-ii) |
 ## Recursion
 |  |
@@ -942,4 +944,8 @@
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0322-coin-change) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
