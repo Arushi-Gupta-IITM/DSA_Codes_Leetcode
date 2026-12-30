@@ -339,6 +339,7 @@
 | [0014-longest-common-prefix](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0044-wildcard-matching](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0044-wildcard-matching) |
 | [0049-group-anagrams](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0058-length-of-last-word) |
 | [0072-edit-distance](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0072-edit-distance) |
@@ -382,6 +383,7 @@
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0042-trapping-rain-water) |
+| [0044-wildcard-matching](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0044-wildcard-matching) |
 | [0053-maximum-subarray](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0053-maximum-subarray) |
 | [0062-unique-paths](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0063-unique-paths-ii) |
@@ -418,6 +420,7 @@
 | [0021-merge-two-sorted-lists](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0021-merge-two-sorted-lists) |
 | [0024-swap-nodes-in-pairs](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0024-swap-nodes-in-pairs) |
 | [0025-reverse-nodes-in-k-group](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0025-reverse-nodes-in-k-group) |
+| [0044-wildcard-matching](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0044-wildcard-matching) |
 | [0050-powx-n](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0050-powx-n) |
 | [0143-reorder-list](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0143-reorder-list) |
 | [0203-remove-linked-list-elements](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0203-remove-linked-list-elements) |
@@ -563,6 +566,7 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0011-container-with-most-water) |
+| [0044-wildcard-matching](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0044-wildcard-matching) |
 | [0134-gas-station](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0134-gas-station) |
 | [0410-split-array-largest-sum](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0410-split-array-largest-sum) |
 | [0455-assign-cookies](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0455-assign-cookies) |
