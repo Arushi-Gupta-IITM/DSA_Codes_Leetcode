@@ -101,6 +101,7 @@
 | [0682-baseball-game](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0682-baseball-game) |
 | [0695-max-area-of-island](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0695-max-area-of-island) |
 | [0704-binary-search](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0704-binary-search) |
+| [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0733-flood-fill](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0733-flood-fill) |
 | [0746-min-cost-climbing-stairs](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0746-min-cost-climbing-stairs) |
 | [0766-toeplitz-matrix](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0766-toeplitz-matrix) |
@@ -413,6 +414,7 @@
 | [0416-partition-equal-subset-sum](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0509-fibonacci-number) |
+| [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0746-min-cost-climbing-stairs](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0746-min-cost-climbing-stairs) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0931-minimum-falling-path-sum](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0931-minimum-falling-path-sum) |
@@ -580,6 +582,7 @@
 | [0410-split-array-largest-sum](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0410-split-array-largest-sum) |
 | [0455-assign-cookies](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0455-assign-cookies) |
 | [0561-array-partition](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0561-array-partition) |
+| [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Arushi-Gupta-IITM/DSA_Codes_Leetcode/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Interactive
